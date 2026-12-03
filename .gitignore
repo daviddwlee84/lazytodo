@@ -7,3 +7,8 @@
 /.specstory/history/
 /.specstory/statistics.json
 /.specstory/references/
+# BEGIN dev agent-history
+/.specstory/history
+/.specstory/references
+/.claude/plans
+# END dev agent-history
